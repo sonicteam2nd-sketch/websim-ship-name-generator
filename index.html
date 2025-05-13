@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ship Name Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "websim": "https://cdn.jsdelivr.net/npm/@websim/core@1.0.3/dist/websim.min.js"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>Ship Name Generator</h1>
+
+        <div class="input-group">
+            <label for="char1-name">Character 1 Name:</label>
+            <input type="text" id="char1-name" placeholder="e.g., Alex">
+            <label for="char1-desc">Character 1 Description:</label>
+            <textarea id="char1-desc" placeholder="e.g., A brave knight, loves cats"></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="char2-name">Character 2 Name:</label>
+            <input type="text" id="char2-name" placeholder="e.g., Jamie">
+            <label for="char2-desc">Character 2 Description:</label>
+            <textarea id="char2-desc" placeholder="e.g., A cunning rogue, skilled with magic"></textarea>
+        </div>
+
+        <button id="generate-btn">Generate Ship Name</button>
+
+        <div class="result-container" id="result">
+            <p id="ship-name">Your ship name will appear here...</p>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+

@@ -1,0 +1,119 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+.container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px; /* Limit maximum width on larger screens */
+    text-align: center;
+    box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+h1 {
+    margin-top: 0;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left; /* Align labels and inputs left within the group */
+}
+
+label {
+    display: block; /* Make labels block elements */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+textarea {
+    width: 100%; /* Make inputs and textareas fill their container */
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    font-size: 1rem; /* Ensure readable font size */
+}
+
+textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 80px; /* Minimum height for description */
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Full width button */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.result-container {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px dashed #007bff;
+    border-radius: 4px;
+    background-color: #e9f7ff;
+    min-height: 50px; /* Give it some minimum height */
+    display: flex; /* Use flexbox to center content */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+#ship-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0056b3;
+    margin: 0; /* Remove default paragraph margin */
+    word-break: break-word; /* Break long words */
+}
+
+/* Mobile responsiveness adjustments */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 10px 15px;
+    }
+
+    #ship-name {
+        font-size: 1.2rem;
+    }
+}
+
+
