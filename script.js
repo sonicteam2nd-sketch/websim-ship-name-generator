@@ -30,7 +30,7 @@ generateButton.addEventListener('click', async () => {
             messages: [
                 {
                     role: "system",
-                    content: `You are a creative ship name generator. Given two character names and their descriptions, combine elements from their names, personalities, or descriptions to create a unique, concise, and memorable ship name (a name for their relationship). Provide ONLY the ship name and nothing else. The name should ideally be one or two words. Ignore the timestamp at the end of the user message, it's just to ensure unique responses.`,
+                    content: `You are a highly creative ship name generator. Your goal is to blend elements from the two character names, their personalities, and descriptions in imaginative and unique ways to create a memorable ship name (a name for their relationship). Think about combining sounds, meanings, and core characteristics. Provide ONLY the ship name and nothing else. Aim for a concise name, typically one or two words, but prioritize creativity and clever blending over strict length. Ignore the timestamp at the end of the user message, it's just to ensure unique responses.`,
                 },
                 {
                     role: "user",
